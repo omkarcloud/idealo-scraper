@@ -1,0 +1,342 @@
+{
+ "items": [
+  {
+   "id": "203248697",
+   "hashedProductId": "fe05afa693bb1edee34916790c9ffa130a5d44b9e48cd921a25aae2cba7b0f12",
+   "offerId": "4c7f1a85fd0e004e484cf96e59126de1",
+   "title": "Apple iPhone 15 128GB Blau",
+   "categoryId": "19116",
+   "subheading": "5G Handy",
+   "characteristics": [
+    "5G Handy",
+    "6,1 Zoll",
+    "Full HD",
+    "60 Hz",
+    "48 MP",
+    "6 GB RAM",
+    "128 GB interner Speicher",
+    "A16 Bionic",
+    "iOS 18",
+    "3.349 mAh"
+   ],
+   "mainProductId": "203235721",
+   "userReviewCount": 914,
+   "formattedTestRating": null,
+   "roundedRating": 90,
+   "imageUrl": "https://cdn.idealo.com/folder/Product/203248/6/203248697/s1_produktbild_mittelgross/apple-iphone-15-128gb-blau.jpg",
+   "href": "https://www.idealo.de/preisvergleich/OffersOfProduct/203248697_-iphone-15-128gb-blau-apple.html",
+   "isSeoRelevant": true,
+   "offerInfo": {
+    "formattedPrice": "545,00 €",
+    "offerCount": 52,
+    "usedOnly": false,
+    "formattedBasePrice": null,
+    "leadoutHref": "https://www.idealo.de/relocator/relocate?offerKey=4c7f1a85fd0e004e484cf96e59126de1&price=545.00&sid=338630&type=offer&pos=1"
+   },
+   "energyInfo": {
+    "imageInfo": {
+     "labelUrl": "https://energylabels.idealo.com/energy-labels/arrows-with-scale/B-Right-WithAGScale.svg",
+     "efficiencyClass": "B"
+    },
+    "labelInfo": null,
+    "tireInfo": null
+   },
+   "bargainInfo": null,
+   "retailMediaInfo": null,
+   "type": "PRODUCT",
+   "shopInfo": {
+    "shopId": "338630",
+    "shopPageUrl": "",
+    "shopName": "smartport.de (Marktplatzhändler)",
+    "shopImageUrl": "https://cdn.idealo.com/folder/Shop/338/6/338630/s1_shop_80x30.png",
+    "deliveryInformation": null,
+    "deliveryStatus": null,
+    "shippingCosts": "0,00 €",
+    "shippingComment": null,
+    "shippingIsFreeOfCharge": false,
+    "isMerchant": false,
+    "merchantId": null,
+    "shippingCostsMap": null,
+    "freeReturnShipping": null,
+    "freeReturnDays": null
+   },
+   "voucherDisclaimer": null,
+   "voucherCode": null,
+   "lastUpdated": null,
+   "rawPrice": 545.0,
+   "isBestseller": false,
+   "bestsellerInfo": null,
+   "hasProsAndCons": true,
+   "sources": [
+    "opensearch"
+   ],
+   "visualSearchItems": []
+  }
+ ],
+ "adSliderItems": [],
+ "filterGroups": [
+  {
+   "id": "productType",
+   "name": "Produkttyp",
+   "filters": [
+    {
+     "id": "10228479",
+     "name": "5G Handy",
+     "pageUrl": "https://www.idealo.de/preisvergleich/ProductCategory/19116F10228479.html?q=0195949034572",
+     "hits": 1,
+     "isResultExpanding": false,
+     "position": 0,
+     "attributeId": null
+    },
+    {
+     "id": "4287437",
+     "name": "LTE Smartphone",
+     "pageUrl": "https://www.idealo.de/preisvergleich/ProductCategory/19116F4287437.html?q=0195949034572",
+     "hits": 1,
+     "isResultExpanding": false,
+     "position": 1,
+     "attributeId": null
+    },
+    {
+     "id": "2305516",
+     "name": "Phablet",
+     "pageUrl": "https://www.idealo.de/preisvergleich/ProductCategory/19116F2305516.html?q=0195949034572",
+     "hits": 1,
+     "isResultExpanding": false,
+     "position": 2,
+     "attributeId": null
+    }
+   ],
+   "popularFilters": [],
+   "index": 0
+  },
+  {
+   "id": "manufacturer",
+   "name": "Hersteller",
+   "filters": [
+    {
+     "id": "11880",
+     "name": "Apple",
+     "pageUrl": null,
+     "hits": 1,
+     "isResultExpanding": false,
+     "position": 0,
+     "attributeId": null,
+     "_links": {
+      "enable": {
+       "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=0195949034572&allowDelphi=false&manufacturerIds=11880"
+      }
+     }
+    }
+   ],
+   "popularFilters": [],
+   "index": 1
+  },
+  {
+   "id": "category",
+   "name": "Kategorie",
+   "filters": [
+    {
+     "id": "19116",
+     "name": "Handys & Smartphones",
+     "pageUrl": "https://www.idealo.de/preisvergleich/ProductCategory/19116F19116.html?q=0195949034572",
+     "hits": 1,
+     "isResultExpanding": false,
+     "position": 0,
+     "attributeId": null
+    }
+   ],
+   "popularFilters": [],
+   "index": 2
+  }
+ ],
+ "itemStates": {
+  "FAST_DELIVERABLE": {
+   "hits": 1,
+   "_links": {
+    "enable": {
+     "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&itemStates=FAST_DELIVERABLE&query=0195949034572&allowDelphi=false"
+    }
+   }
+  },
+  "EXCLUDE_USED": {
+   "hits": 0,
+   "_links": {
+    "enable": {
+     "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&itemStates=EXCLUDE_USED&query=0195949034572&allowDelphi=false"
+    }
+   }
+  }
+ },
+ "discount": {},
+ "priceRanges": {
+  "dynamicRange": {
+   "fromPrice": 545,
+   "toPrice": 545,
+   "hits": 0,
+   "_links": {
+    "enable": {
+     "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=0195949034572&allowDelphi=false{&priceFrom,priceTo}",
+     "templated": true
+    }
+   }
+  },
+  "selectedRange": null,
+  "ranges": [
+   {
+    "fromPrice": null,
+    "toPrice": null,
+    "hits": 1,
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=0195949034572&allowDelphi=false"
+     }
+    }
+   }
+  ]
+ },
+ "promotedFilters": [],
+ "quickFilters": [],
+ "metadata": {
+  "search": {
+   "resultCount": 1,
+   "unclusteredResultCount": 1,
+   "productCount": 1,
+   "offerCount": 0,
+   "clusterCount": 0,
+   "productsWithTestCount": 0,
+   "resultItems": [
+    {
+     "id": "203248697",
+     "categoryId": "19116",
+     "title": "Apple iPhone 15 128GB Blau",
+     "type": "PRODUCT",
+     "offerId": "4c7f1a85fd0e004e484cf96e59126de1",
+     "sources": [
+      "opensearch"
+     ]
+    }
+   ],
+   "tags": [
+    "ean",
+    "bot",
+    "mainsearch",
+    "numeric",
+    "bad_bot"
+   ],
+   "mostRelevantCategoryId": "19116",
+   "autoSearchFallback": null,
+   "searchModifications": {
+    "redirectUrl": "https://www.idealo.de/preisvergleich/OffersOfProduct/203248697_-iphone-15-128gb-blau-apple.html",
+    "pageUrl": null,
+    "modifiers": [
+     "PRODUCT_REDIRECT"
+    ],
+    "usedQuery": null,
+    "alternativeQueries": []
+   },
+   "sponsoredSlider": false,
+   "sponsoredSearchResultTiles": false,
+   "entityInfo": null
+  },
+  "pagination": {
+   "first": {
+    "index": 0,
+    "pageUrl": null,
+    "_links": {
+     "self": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=0195949034572&allowDelphi=false"
+     }
+    }
+   },
+   "last": {
+    "index": 0,
+    "pageUrl": null,
+    "_links": {
+     "self": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=0195949034572&allowDelphi=false"
+     }
+    }
+   },
+   "next": null,
+   "prev": null
+  },
+  "sorting": {
+   "CREATION_DATE_DESC": {
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&sort=CREATION_DATE_DESC&query=0195949034572&allowDelphi=false"
+     }
+    }
+   },
+   "PRICE_DESC": {
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&sort=PRICE_DESC&query=0195949034572&allowDelphi=false"
+     }
+    }
+   },
+   "BASE_PRICE_ASC": {
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&sort=BASE_PRICE_ASC&query=0195949034572&allowDelphi=false"
+     }
+    }
+   },
+   "PRICE_ASC": {
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&sort=PRICE_ASC&query=0195949034572&allowDelphi=false"
+     }
+    }
+   },
+   "RELEVANCE_DESC": {
+    "_links": {
+     "self": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=0195949034572&allowDelphi=false"
+     }
+    }
+   }
+  },
+  "resetting": {
+   "searchCriteria": {
+    "pageUrl": null,
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&query=0195949034572"
+     }
+    }
+   },
+   "initialSearch": {
+    "pageUrl": null,
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=0195949034572&allowDelphi=false"
+     }
+    }
+   }
+  },
+  "titleInfo": {
+   "prefix": [],
+   "baseTitle": "Ergebnisse",
+   "postfix": []
+  },
+  "delphiHintUrl": null,
+  "userQuery": "0195949034572",
+  "pageType": "mainsearch"
+ },
+ "relatedQueries": [],
+ "categoryFilters": [
+  {
+   "id": "19116",
+   "name": "Handys & Smartphones",
+   "count": 1,
+   "pageUrl": "https://www.idealo.de/preisvergleich/ProductCategory/19116.html?q=0195949034572",
+   "productImageUrl": "https://cdn.idealo.com/images/category/de_DE/19116/48x40.jpg",
+   "index": 0
+  }
+ ],
+ "sizeFilterGroups": [],
+ "selectedFilters": [],
+ "selectedSizeFilters": []
+}

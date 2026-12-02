@@ -1,0 +1,12 @@
+services:
+  idealo-scraper:
+    build: .
+    restart: unless-stopped
+    shm_size: "1gb"
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional: your own connection works for every endpoint. If the price history
+      # answers 502 (Akamai did not validate Chrome on your connection), set a datacenter proxy.
+      # - IDEALO_PROXY=http://user:pass@host:port

@@ -1,0 +1,131 @@
+{
+ "items": [],
+ "adSliderItems": [],
+ "filterGroups": [],
+ "itemStates": {
+  "EXCLUDE_USED": {
+   "hits": 0,
+   "_links": {
+    "enable": {
+     "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&itemStates=EXCLUDE_USED&query=qzxwvkjhgfd&allowDelphi=true"
+    }
+   }
+  }
+ },
+ "discount": {},
+ "priceRanges": {
+  "dynamicRange": {
+   "fromPrice": 0,
+   "toPrice": null,
+   "hits": 0,
+   "_links": {
+    "enable": {
+     "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=qzxwvkjhgfd&allowDelphi=true{&priceFrom,priceTo}",
+     "templated": true
+    }
+   }
+  },
+  "selectedRange": null,
+  "ranges": []
+ },
+ "promotedFilters": [],
+ "quickFilters": [],
+ "metadata": {
+  "search": {
+   "resultCount": 0,
+   "unclusteredResultCount": 0,
+   "productCount": 0,
+   "offerCount": 0,
+   "clusterCount": 0,
+   "productsWithTestCount": 0,
+   "resultItems": [],
+   "tags": [],
+   "mostRelevantCategoryId": null,
+   "autoSearchFallback": null,
+   "searchModifications": {
+    "redirectUrl": null,
+    "pageUrl": null,
+    "modifiers": [],
+    "usedQuery": null,
+    "alternativeQueries": []
+   },
+   "sponsoredSlider": false,
+   "sponsoredSearchResultTiles": false,
+   "entityInfo": null
+  },
+  "pagination": {
+   "first": null,
+   "last": null,
+   "next": null,
+   "prev": null
+  },
+  "sorting": {
+   "CREATION_DATE_DESC": {
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&sort=CREATION_DATE_DESC&query=qzxwvkjhgfd&allowDelphi=true"
+     }
+    }
+   },
+   "BASE_PRICE_ASC": {
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&sort=BASE_PRICE_ASC&query=qzxwvkjhgfd&allowDelphi=true"
+     }
+    }
+   },
+   "PRICE_DESC": {
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&sort=PRICE_DESC&query=qzxwvkjhgfd&allowDelphi=true"
+     }
+    }
+   },
+   "RELEVANCE_DESC": {
+    "_links": {
+     "self": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=qzxwvkjhgfd&allowDelphi=true"
+     }
+    }
+   },
+   "PRICE_ASC": {
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&sort=PRICE_ASC&query=qzxwvkjhgfd&allowDelphi=true"
+     }
+    }
+   }
+  },
+  "resetting": {
+   "searchCriteria": {
+    "pageUrl": null,
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&query=qzxwvkjhgfd"
+     }
+    }
+   },
+   "initialSearch": {
+    "pageUrl": null,
+    "_links": {
+     "enable": {
+      "href": "https://www.idealo.de/csr/api/v2/modules/mainSearchResult?locale=de_DE&itemsPerPage=60&query=qzxwvkjhgfd&allowDelphi=true"
+     }
+    }
+   }
+  },
+  "titleInfo": {
+   "prefix": [],
+   "baseTitle": "Ergebnisse",
+   "postfix": []
+  },
+  "delphiHintUrl": null,
+  "userQuery": "qzxwvkjhgfd",
+  "pageType": "mainsearch"
+ },
+ "relatedQueries": [],
+ "categoryFilters": [],
+ "sizeFilterGroups": [],
+ "selectedFilters": [],
+ "selectedSizeFilters": []
+}
